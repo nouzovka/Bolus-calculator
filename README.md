@@ -4,6 +4,7 @@ Aplikace je ve stálém vývoji, uvítám jakékoliv podněty a nápady
 
 
 Zkrácený odkaz: https://1url.cz/@boluskalkulacka
+FB: https://www.facebook.com/lukas.bouda.50/
 
 Aktuální funkce k 21.12.2026
   - světlý, tmavý režim
@@ -15,4 +16,4 @@ TODO:
   - změna ikony aplikace
   - dokončit historii
   - upozornění na novou verzi a následná aktualizace
-  - 
+
